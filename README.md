@@ -33,17 +33,10 @@
 
 ## OUTPUT :
 
-## Support Removal Process
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/772fb2a3-62b2-4654-8777-d06c89da300e)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/54ddd8f1-cf4e-4812-9573-129f16839b59)
-
-## UV Curing of 3D printed part
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/b8aaa899-f319-4192-9dd7-126717137bfd)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/5fa69c3d-4e61-4226-b2ad-b0765c0cd498)
-
-## Heat Treatment of 3D printed part
-![123_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/22c2fbe1-2159-46bf-b6aa-d7704484aa8a)
-![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
+<img width="1124" height="681" alt="Screenshot 2026-12-08 084027" src="https://github.com/user-attachments/assets/9fa7bff0-91c2-4a0e-a9a3-1160749ae4bd" />
+<img width="1313" height="714" alt="Screenshot 2026-12-08 084002" src="https://github.com/user-attachments/assets/c7abb60c-d724-4c2a-b659-0673e98bcf80" />
+<img width="1110" height="738" alt="Screenshot 2026-12-08 083937" src="https://github.com/user-attachments/assets/c18cbbc0-9cf7-412d-8c27-cf607d5833ef" />
+<img width="1118" height="719" alt="Screenshot 2026-12-08 083919" src="https://github.com/user-attachments/assets/160a0d16-358a-43b8-bb94-86f8f70d6d38" />
 
 ## Output:
 
